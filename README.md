@@ -101,8 +101,8 @@ hcp-crm/
 ### 1. Clone & Configure
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/hcp-crm.git
-cd hcp-crm
+git clone https://github.com/jaypatel18543/hcp-crm-ai.git
+cd hcp-crm-ai
 ```
 
 ### 2. Backend Setup
@@ -231,3 +231,6 @@ GET    /health                    Health check
 
 ## 📝 License
 MIT
+
+## Project status
+Source code is available. The architecture and features above describe the project documentation; live deployment and end-to-end execution have not been independently verified. Use synthetic data for demonstrations and keep credentials and sensitive health information out of version control.
